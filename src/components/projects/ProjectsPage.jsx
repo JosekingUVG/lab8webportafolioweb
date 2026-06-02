@@ -12,7 +12,7 @@ export default function ProjectsPage() {
       technologies: ["React", "Vite", "JavaScript"],
       image: "/projects/NotBalatro.png",
       github: "https://github.com/JosekingUVG/webproyecto2",
-      demo: "#",
+      demo: "https://webproyecto2.vercel.app/",
     },
     {
       id: 2,
